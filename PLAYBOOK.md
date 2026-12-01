@@ -121,8 +121,11 @@ half, under the hook. Other slides stay text-only.
   only: photos of ancient busts or old engravings. Never AI-generated faces. Public domain / CC0 preferred; a CC BY or
   CC BY-SA image needs "Photo: <author>, CC BY-SA" added to the caption above the hashtags.
 - Library so far (Nov 9, from images Jim attached): `marcus-1` (armored bust, Toulouse; CC BY-SA 3.0, Pierre-Selim),
-  `marcus-2` (Glyptothek Munich; use `portrait('marcus-2', drop=0.28)` to trim the pedestal; license NOT yet confirmed,
-  so confirm on Commons before its first post), `seneca-1` (Berlin double herm; CC BY-SA 3.0, Marcus Cyron).
+  `marcus-2` (Glyptothek Munich; use `portrait('marcus-2', drop=0.28)` to trim the pedestal;
+  confirmed public domain on Commons Dec 1, 2026, no credit line needed), `seneca-1` (Berlin double herm; CC BY-SA 3.0,
+  Marcus Cyron), `epictetus-1` (added Dec 1, 2026: Theodoor Galle's 1605 engraved medallion from Lipsius's Seneca
+  Opera, public domain, no credit line needed; it keeps its oval frame and "EPICTETVS" label; checked on the fresco,
+  marble and journal looks).
   For a CC BY-SA image add this line above the hashtags: `Bust photo: <author>, CC BY-SA 3.0 (cropped and toned).`
 - Epictetus has no surviving ancient likeness; use an old engraving and never describe it as what he looked like.
 - Rotate images for the same Stoic (e.g. marcus-1, marcus-2) so consecutive posts don't repeat a face.
