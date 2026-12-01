@@ -107,7 +107,7 @@ Run `python tools/render.py posts/<account>/<file>.py --reel` on the named earli
 re-renders slides into `<account>/<NNN>/` again (identical, harmless); don't commit duplicates. Send the
 `_build/...-reel.mp4` to Jim with a ready-to-paste caption. Don't post Reels through Windsor.
 "Best performer of week 1": pick the carousel with the most saves+shares (or likes if those are unavailable)
-from Windsor's read connector `instagram_public`; if no data, pick the newest carousel that hasn't been a Reel.
+from Windsor's `instagram` connector (our own accounts); if no data, pick the newest carousel that hasn't been a Reel.
 
 ## Portrait on @applied_stoic slide 1 (added Nov 9, 2026, Jim's request)
 Jim liked a quote account whose slide pairs the text with a vintage portrait (paper look, subject cut out and faded
@@ -177,7 +177,8 @@ half, under the hook. Other slides stay text-only.
 
 ## Daily comment picks (added Nov 5, 2026; separate scheduled task "IG comment picks")
 Goal: Jim spends about 5 minutes a day commenting from @applied_stoic and @dollartrail on fresh posts in each niche.
-- Watchlist: `WATCHLIST.md` (each handle must also be a tracked account in Windsor `instagram_public`).
+- Watchlist: `WATCHLIST.md`. Since Dec 1, 2026 the competitor posts are read in Jim's Chrome (Windsor `instagram_public`
+  was dropped to cut cost): follow `tools/chrome_collect.md`, then rank with `comment_picks.py`.
 - Ranking: `python tools/comment_picks.py <rows.json>` picks up to 4 posts per niche: posted in the last 24 hours,
   under 400 comments, fastest-moving for the account's size, one post per account.
 - For each pick, draft one comment Jim can paste or tweak: 1 to 2 sentences, about the post's actual point, adding one
@@ -187,8 +188,8 @@ Goal: Jim spends about 5 minutes a day commenting from @applied_stoic and @dolla
   drop that pick rather than write filler.
 - Run every draft through the `humanizer` skill (rewrite mode) before sending, and keep only drafts that score 90+.
   Watch for drafts in the same list that start or end the same way ("I'd love to...", "Curious..."); vary them.
-- Paused niches: a WATCHLIST heading containing PAUSED is skipped (the script lists it under "paused"). Don't pull
-  those handles from Windsor, leave that account's section out of the message, and count only active niches in the
+- Paused niches: a WATCHLIST heading containing PAUSED is skipped (the script lists it under "paused"). Don't open
+  those handles in Chrome, leave that account's section out of the message, and count only active niches in the
   notification. @dollartrail is paused as of Nov 7, 2026 (Instagram restriction); resume only when Jim says so, and
   then start at 1 to 2 comments a day, spread out, not only on the biggest finance accounts.
 - Instagram's API can't post comments on other accounts' posts, so Jim posts them in the app. Switch to the right

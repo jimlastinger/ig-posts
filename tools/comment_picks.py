@@ -1,7 +1,7 @@
 """Rank fresh posts from WATCHLIST.md accounts for Jim to comment on.
 
-Input: a JSON file of Windsor `instagram_public` rows (the get_data result, either the whole
-{"data": [...]} object or just the list) with fields profile_username, profile_followers_count,
+Input: a JSON file of post rows collected in Chrome per tools/chrome_collect.md (a list, or {"data": [...]};
+the old Windsor `instagram_public` get_data output has the same fields) with fields profile_username, profile_followers_count,
 media_id, media_timestamp, media_type, media_permalink, media_like_count, media_comments_count,
 media_caption.
 
