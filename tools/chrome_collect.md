@@ -55,5 +55,8 @@ JSON.stringify({
   media_caption: ((d.match(/:\s*"([\s\S]*)"\.?\s*$/) || [])[1] || '').slice(0, 600)
 })
 ```
+Reels: open them as `https://www.instagram.com/p/<shortcode>/`, not `/reel/`. The /reel/ URL redirects to the
+/reels/ viewer, which has no `time[datetime]` (timestamp comes back empty). Set media_type VIDEO yourself for
+grid links that were /reel/. (Found Dec 7, 2026.)
 A post with likes hidden returns `media_like_count: null`; that's fine (the ranker treats it as 0).
 Tested Dec 1, 2026 on @dailystoic: followers 3,445,004, 3 pinned posts detected, post likes/comments/date/caption read.
